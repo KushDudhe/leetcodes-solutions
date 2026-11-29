@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0242-valid-anagram](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0344-reverse-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
