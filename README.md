@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0704-binary-search) |
+| [0735-asteroid-collision](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0735-asteroid-collision) |
 | [0977-squares-of-a-sorted-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1051-height-checker) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0258-add-digits) |
+| [0735-asteroid-collision](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0735-asteroid-collision) |
 | [1929-concatenation-of-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Number Theory
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0234-palindrome-linked-list) |
+| [0735-asteroid-collision](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0735-asteroid-collision) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Counting Sort
 |  |
