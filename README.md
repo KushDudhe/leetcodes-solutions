@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0735-asteroid-collision) |
 | [0977-squares-of-a-sorted-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1051-height-checker) |
+| [1200-minimum-absolute-difference](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1200-minimum-absolute-difference) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1051-height-checker) |
+| [1200-minimum-absolute-difference](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1200-minimum-absolute-difference) |
 ## Counting
 |  |
 | ------- |
