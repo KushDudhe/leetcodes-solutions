@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
 |  |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2351-first-letter-to-appear-twice](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
