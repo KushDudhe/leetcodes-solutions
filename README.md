@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3842-toggle-light-bulbs](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2351-first-letter-to-appear-twice) |
+| [3842-toggle-light-bulbs](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1200-minimum-absolute-difference) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3842-toggle-light-bulbs](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -217,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
