@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1232-check-if-it-is-a-straight-line](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2235-add-two-integers) |
+| [3894-traffic-signal-color](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3174-clear-digits](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3174-clear-digits](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
