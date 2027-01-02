@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0645-set-mismatch) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3842-toggle-light-bulbs](https://github.com/KushDudhe/leetcodes-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1816-truncate-sentence](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1816-truncate-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KushDudhe/leetcodes-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KushDudhe/leetcodes-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
